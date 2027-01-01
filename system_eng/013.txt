@@ -1,2 +1,2 @@
-The ambient temperature
-is too high or too low.
+The temperature is too high or
+low. Move to a suitable place.

@@ -1,4 +1,4 @@
 At this point, if your
-theory had any mistake
-you will lose time as
-per usual.
+theory had mistakes, you
+will lose time for each
+wrong block.
