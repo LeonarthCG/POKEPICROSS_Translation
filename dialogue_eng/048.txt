@@ -1,4 +1,3 @@
-If the time limit for a
-par time has already been
-reached then the counter
-will look like this!
+Once the par time has run
+out, the time left is shown
+in black, like this!

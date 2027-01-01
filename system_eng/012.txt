@@ -1,2 +1,2 @@
-The Universal Game Link
-Cable is not connected.
+The cable is not connected or
+the printer is turned off.

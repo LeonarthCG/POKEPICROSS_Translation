@@ -1,2 +1,1 @@
-The music and background will
-change to match that Pokémon!
+to switch to that Pokémon!

@@ -1,2 +1,2 @@
-The printer's paper
-needs to be changed.
+The printer's paper is jammed.
+Please remove the paper.
